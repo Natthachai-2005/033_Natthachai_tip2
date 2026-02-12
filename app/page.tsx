@@ -25,8 +25,7 @@ export default function Home() {
       </h1>
 
       <div className="text-3xl font-bold text-yellow-700 p-10 space-y-6">
-        
-        {/* Bill */}
+    
         <div>
           <label>Bill</label>
           <br />
@@ -39,7 +38,6 @@ export default function Home() {
           />
         </div>
 
-        {/* Tip */}
         <div>
           <div className="text-green-500">Tip</div>
           <button
@@ -51,7 +49,7 @@ export default function Home() {
           </button>
         </div>
 
-        {/* Tip Total */}
+
         <div>
           <div className="text-green-700">Tip Total</div>
           <div className="bg-white text-2xl text-green-700 font-bold px-5 py-3 rounded-lg w-64 text-center mt-2">
@@ -59,7 +57,7 @@ export default function Home() {
           </div>
         </div>
 
-        {/* Bill Total */}
+
         <div>
           <div className="text-red-600">Bill Total</div>
           <div className="bg-white text-2xl text-red-600 font-bold rounded-lg w-64 text-center px-5 py-10 mt-2">
@@ -67,7 +65,7 @@ export default function Home() {
           </div>
         </div>
 
-        {/* Button */}
+
         <button
           onClick={calculate}
           className="bg-purple-500 text-xl text-white font-bold px-10 py-5 rounded-lg"
